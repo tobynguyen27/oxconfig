@@ -1,0 +1,46 @@
+{
+  "name": "@tobyngn/oxconfig",
+  "version": "1.0.0",
+  "description": "A collection of personal and opinionated Oxc configurations.",
+  "homepage": "https://github.com/tobynguyen27/oxconfig#readme",
+  "bugs": {
+    "url": "https://github.com/tobynguyen27/oxconfig/issues"
+  },
+  "license": "MIT",
+  "author": "Toby Nguyen <hi@tobyngn.me>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tobynguyen27/oxconfig.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "vp run build",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  }
+}
